@@ -1,4 +1,4 @@
-# 🧠 Employee Salary Prediction using Deep Learning
+# 🧠 Credit Card Fraud Detection
 ### SE4050 - Deep Learning (July 2025)
 **Group Project**
 ## 📘 Project Overview
