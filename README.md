@@ -1,21 +1,42 @@
-# 🧠 Credit Card Fraud Detection
-### SE4050 - Deep Learning (July 2025)
-**Group Project**
-## 📘 Project Overview
+### 📘 **Description**
 
-This project aims to **detect fraudulent credit card transactions** using various **deep learning models** trained on real-world financial data.
-Fraud detection is a critical cybersecurity task that helps financial institutions identify suspicious transactions and prevent financial losses.
+This script builds and evaluates an **LSTM-based deep learning model** for **credit card fraud detection** using transaction sequence data. It captures **temporal spending patterns** to identify anomalies that indicate fraudulent activity.
 
-We designed and compared **multiple neural network architectures** to evaluate their performance and suitability for highly imbalanced transactional datasets.
+---
 
-## 🎯 Objectives
+### 🧠 **Key Features**
 
-* Develop a deep learning pipeline for fraud detection using transaction data.
-* Experiment with multiple model architectures:
+* **Preprocessing:**
+  Loads the Kaggle *Credit Card Fraud Detection* dataset, scales numeric features, encodes categorical data, and creates sequential samples for LSTM input.
 
-  1. **Deep Neural Network (DNN)** – Baseline classifier.
-  2. **Autoencoder** – Unsupervised anomaly detection.
-  3. **1D Convolutional Neural Network (1D-CNN)** – Feature pattern extraction.
-  4. **LSTM Network** – Sequential behavior analysis.
-* Perform preprocessing, feature selection, and visualization.
-* Evaluate and compare performance using classification metrics (Precision, Recall, F1-Score, ROC–AUC).
+* **Model Architecture:**
+  **LSTM(64)** → **Dropout(0.3)** → **BatchNormalization** → **Dense(32, ReLU)** → **Dropout(0.3)** → **Dense(1, Sigmoid)**
+  *(Optimizer: Adam, Loss: Binary Crossentropy)*
+
+* **Training:**
+  Includes **EarlyStopping**, **ReduceLROnPlateau**, and **ModelCheckpoint** callbacks.
+  Uses **class weighting** to handle imbalanced data.
+
+* **Evaluation:**
+  Reports **Accuracy**, **Precision**, **Recall**, **AUC score**, **Confusion Matrix**, and plots **training curves** and **ROC curve**.
+
+* **Outputs:**
+
+  * Saves best model as `best_lstm_model.h5`
+  * Saves plots: `lstm_training_history.png`, `lstm_roc_curve.png`
+
+---
+
+### ⚙️ **Pipeline Summary**
+
+1. Load and preprocess data (`creditcard.csv`)
+2. Create transaction sequences
+3. Split into train/validation/test sets
+4. Train LSTM model
+5. Evaluate and visualize results
+
+---
+
+In short:
+
+> **This script implements a complete, end-to-end LSTM-based credit card fraud detection system — from preprocessing to model training, evaluation, and visualization — optimized for handling imbalanced datasets.**
