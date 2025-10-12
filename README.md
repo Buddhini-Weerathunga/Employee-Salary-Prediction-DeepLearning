@@ -6,7 +6,10 @@ This notebook implements an Autoencoder-based fraud detection system using unsup
 Key Features:
 
 Unsupervised Learning: Trains only on normal transactions
+
 Anomaly Detection: Uses reconstruction error for fraud identification
+
 Encoder-Decoder Architecture: Compresses and reconstructs transaction features
+
 Threshold-based Classification: Automatic anomaly threshold calculation
 
