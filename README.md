@@ -1,6 +1,6 @@
 # 🧠 Deep Neural Network (DNN) for Credit Card Fraud Detection
 
-###  **Project Overview**
+### Project Overview
 This notebook implements a Deep Neural Network (DNN) as a baseline classifier for credit card fraud detection. The DNN serves as a benchmark to compare against more advanced models like LSTM, CNN, and Autoencoder.
 
 ### Why DNN as Baseline?
