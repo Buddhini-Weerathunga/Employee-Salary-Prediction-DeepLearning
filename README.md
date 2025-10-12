@@ -10,18 +10,18 @@ This notebook implements a Deep Neural Network (DNN) as a baseline classifier fo
 * ✅ Interpretable: Easy to understand and debug
 
 ### Model Architecture
-Input Layer → Dense(128) → BatchNorm → Dropout → 
-Dense(64) → BatchNorm → Dropout → 
-Dense(32) → BatchNorm → Dropout → 
-Dense(1, sigmoid)
+* Input Layer → Dense(128) → BatchNorm → Dropout → 
+* Dense(64) → BatchNorm → Dropout → 
+* Dense(32) → BatchNorm → Dropout → 
+* Dense(1, sigmoid)
 
-✅ Optimizer: Adam
-✅ Loss Function: Binary Crossentropy with class weights
-✅ Regularization: Dropout + Batch Normalization
+* ✅ Optimizer: Adam
+* ✅ Loss Function: Binary Crossentropy with class weights
+* ✅ Regularization: Dropout + Batch Normalization
 
 ### Key Features
-Class Imbalance Handling: Weighted loss function
-Regularization: Prevents overfitting with dropout
-Early Stopping: Automatic training termination
-Comprehensive Evaluation: Multiple metrics and visualizations
+* Class Imbalance Handling: Weighted loss function
+* Regularization: Prevents overfitting with dropout
+* Early Stopping: Automatic training termination
+* Comprehensive Evaluation: Multiple metrics and visualizations
 
