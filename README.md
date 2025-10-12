@@ -4,10 +4,11 @@
 This notebook implements a Deep Neural Network (DNN) as a baseline classifier for credit card fraud detection. The DNN serves as a benchmark to compare against more advanced models like LSTM, CNN, and Autoencoder.
 
 ### Why DNN as Baseline?
-* ✅ Simple Architecture: Dense layers with dropout and batch normalization
-* ✅ Fast Training: Quick to train and evaluate
-* ✅ Good Performance: Reliable baseline performance for comparison
-* ✅ Interpretable: Easy to understand and debug
+
+✅ Simple Architecture: Dense layers with dropout and batch normalization  
+✅ Fast Training: Quick to train and evaluate  
+✅ Good Performance: Reliable baseline performance for comparison  
+✅ Interpretable: Easy to understand and debug
 
 ### Model Architecture
 * Input Layer → Dense(128) → BatchNorm → Dropout → 
