@@ -1,42 +1,28 @@
-### 📘 **Description**
+Autoencoder for Credit Card Fraud Detection
+Unsupervised Anomaly Detection Approach
 
-This script builds and evaluates an **LSTM-based deep learning model** for **credit card fraud detection** using transaction sequence data. It captures **temporal spending patterns** to identify anomalies that indicate fraudulent activity.
+This notebook implements an Autoencoder-based fraud detection system using unsupervised learning. The autoencoder learns normal transaction patterns and identifies fraud as anomalies based on reconstruction error.
 
----
+🎯Key Features:
 
-### 🧠 **Key Features**
+Unsupervised Learning: Trains only on normal transactions
 
-* **Preprocessing:**
-  Loads the Kaggle *Credit Card Fraud Detection* dataset, scales numeric features, encodes categorical data, and creates sequential samples for LSTM input.
+Anomaly Detection: Uses reconstruction error for fraud identification
 
-* **Model Architecture:**
-  **LSTM(64)** → **Dropout(0.3)** → **BatchNormalization** → **Dense(32, ReLU)** → **Dropout(0.3)** → **Dense(1, Sigmoid)**
-  *(Optimizer: Adam, Loss: Binary Crossentropy)*
+Encoder-Decoder Architecture: Compresses and reconstructs transaction features
 
-* **Training:**
-  Includes **EarlyStopping**, **ReduceLROnPlateau**, and **ModelCheckpoint** callbacks.
-  Uses **class weighting** to handle imbalanced data.
+Threshold-based Classification: Automatic anomaly threshold calculation
 
-* **Evaluation:**
-  Reports **Accuracy**, **Precision**, **Recall**, **AUC score**, **Confusion Matrix**, and plots **training curves** and **ROC curve**.
+Model Architecture:
 
-* **Outputs:**
+Input → Encoder(64→32→16) → Latent Space → Decoder(32→64→Input) → Reconstruction
 
-  * Saves best model as `best_lstm_model.h5`
-  * Saves plots: `lstm_training_history.png`, `lstm_roc_curve.png`
+🔍 Detection Method:
 
----
+1.Train autoencoder on normal transactions only
 
-### ⚙️ **Pipeline Summary**
+2.Calculate reconstruction errors for all transactions
 
-1. Load and preprocess data (`creditcard.csv`)
-2. Create transaction sequences
-3. Split into train/validation/test sets
-4. Train LSTM model
-5. Evaluate and visualize results
+3.Set threshold at 95th percentile of normal errors
 
----
-
-In short:
-
-> **This script implements a complete, end-to-end LSTM-based credit card fraud detection system — from preprocessing to model training, evaluation, and visualization — optimized for handling imbalanced datasets.**
+4.Classify high reconstruction error as fraud
