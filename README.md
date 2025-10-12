@@ -19,7 +19,7 @@ Input → Encoder(64→32→16) → Latent Space → Decoder(32→64→Input) �
 
 🔍 Detection Method:
 
-Train autoencoder on normal transactions only
-Calculate reconstruction errors for all transactions
-Set threshold at 95th percentile of normal errors
-Classify high reconstruction error as fraud
+1.Train autoencoder on normal transactions only
+2.Calculate reconstruction errors for all transactions
+3.Set threshold at 95th percentile of normal errors
+4.Classify high reconstruction error as fraud
