@@ -18,3 +18,8 @@ Model Architecture:
 Input → Encoder(64→32→16) → Latent Space → Decoder(32→64→Input) → Reconstruction
 
 🔍 Detection Method:
+
+Train autoencoder on normal transactions only
+Calculate reconstruction errors for all transactions
+Set threshold at 95th percentile of normal errors
+Classify high reconstruction error as fraud
