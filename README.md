@@ -16,3 +16,5 @@ Threshold-based Classification: Automatic anomaly threshold calculation
 Model Architecture:
 
 Input → Encoder(64→32→16) → Latent Space → Decoder(32→64→Input) → Reconstruction
+
+🔍 Detection Method:
