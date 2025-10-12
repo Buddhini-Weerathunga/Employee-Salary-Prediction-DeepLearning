@@ -16,9 +16,9 @@ This notebook implements a Deep Neural Network (DNN) as a baseline classifier fo
 * Dense(32) → BatchNorm → Dropout → 
 * Dense(1, sigmoid)
 
-* ✅ Optimizer: Adam
-* ✅ Loss Function: Binary Crossentropy with class weights
-* ✅ Regularization: Dropout + Batch Normalization
+ ✅ Optimizer: Adam
+ ✅ Loss Function: Binary Crossentropy with class weights
+ ✅ Regularization: Dropout + Batch Normalization
 
 ### Key Features
 * Class Imbalance Handling: Weighted loss function
