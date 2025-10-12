@@ -1,28 +1,27 @@
-Autoencoder for Credit Card Fraud Detection
-Unsupervised Anomaly Detection Approach
 
-This notebook implements an Autoencoder-based fraud detection system using unsupervised learning. The autoencoder learns normal transaction patterns and identifies fraud as anomalies based on reconstruction error.
+**Credit Card Fraud Detection** 👇
 
-🎯Key Features:
+---
 
-Unsupervised Learning: Trains only on normal transactions
+## 📘 Project Overview
 
-Anomaly Detection: Uses reconstruction error for fraud identification
+This project aims to **detect fraudulent credit card transactions** using various **deep learning models** trained on real-world financial data.
+Fraud detection is a critical cybersecurity task that helps financial institutions identify suspicious transactions and prevent financial losses.
 
-Encoder-Decoder Architecture: Compresses and reconstructs transaction features
+We designed and compared **multiple neural network architectures** to evaluate their performance and suitability for highly imbalanced transactional datasets.
 
-Threshold-based Classification: Automatic anomaly threshold calculation
+---
 
-Model Architecture:
+## 🎯 Objectives
 
-Input → Encoder(64→32→16) → Latent Space → Decoder(32→64→Input) → Reconstruction
+* Develop a deep learning pipeline for fraud detection using transaction data.
+* Experiment with multiple model architectures:
 
-🔍 Detection Method:
+  1. **Deep Neural Network (DNN)** – Baseline classifier.
+  2. **Autoencoder** – Unsupervised anomaly detection.
+  3. **1D Convolutional Neural Network (1D-CNN)** – Feature pattern extraction.
+  4. **LSTM Network** – Sequential behavior analysis.
+* Perform preprocessing, feature selection, and visualization.
+* Evaluate and compare performance using classification metrics (Precision, Recall, F1-Score, ROC–AUC).
 
-1.Train autoencoder on normal transactions only
-
-2.Calculate reconstruction errors for all transactions
-
-3.Set threshold at 95th percentile of normal errors
-
-4.Classify high reconstruction error as fraud
+---
