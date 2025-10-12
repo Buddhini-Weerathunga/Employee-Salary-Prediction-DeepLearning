@@ -13,3 +13,4 @@ Encoder-Decoder Architecture: Compresses and reconstructs transaction features
 
 Threshold-based Classification: Automatic anomaly threshold calculation
 
+Model Architecture:
